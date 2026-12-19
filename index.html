@@ -1,0 +1,247 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manas Mishra — Backend Engineer</title><meta name="description" content="Backend engineer in Pune building Node.js services, messaging systems and deployment tooling. Explore my work at Bajaj Finserv Health and Job Pilot.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f9f9f5;color:#161921;font:17px/1.55 Arial,sans-serif;--b:#244fed;--line:#d6d8d9}a,button{color:inherit;text-decoration:none;cursor:pointer}main,header,footer{width:min(1160px,89%);margin:auto}header,nav,.row,.actions,footer{display:flex;align-items:center;gap:30px}header,footer,.row{justify-content:space-between}header{height:90px;border-bottom:1px solid var(--line);font-size:15px}nav a:hover,footer a:hover,summary:hover{color:var(--b)}.mark{font:bold 28px Arial;letter-spacing:-3px}.mark span,h1 span{color:var(--b)}.btn,button{display:inline-flex;align-items:center;justify-content:center;gap:15px;font:600 15px Arial;padding:16px 22px;border-radius:8px;background:var(--b);border:1px solid var(--b);color:white}.outline{background:transparent;color:inherit;border-color:#afb4be}header .btn{padding:11px 17px;color:white;background:#191c24;border-color:#191c24}.btn:hover,button:hover{background:#1235b4;color:white}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:76px 0 72px}.mono,small{font:12px/1.6 'Courier New',monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--b);font-weight:bold}.status{display:flex;align-items:center;gap:11px;color:#39434a}.status:before{content:'';width:9px;height:9px;background:#139961;border-radius:50%;box-shadow:0 0 0 4px #d9f1e4}h1{font-size:clamp(90px,9.5vw,144px);line-height:.85;letter-spacing:-.085em;margin:30px 0 28px -6px}h2,h3,p{margin:0}h2{font-size:clamp(38px,5vw,68px);line-height:1.1;letter-spacing:-.06em;margin:12px 0 38px}h3{font-size:30px;letter-spacing:-.045em;line-height:1.2}p{color:#505666;max-width:53ch;margin:16px 0 26px}.hero p{max-width:440px;font-size:18px}.actions{gap:12px;flex-wrap:wrap}.art{width:100%;display:block}.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:36px 0;border-block:1px solid var(--line)}.stats div{padding-left:12%;border-left:1px solid var(--line);font-size:15px;color:#565e69}.stats div:first-child{border:none;padding:0}.stats b{display:block;color:#171b26;font-size:42px;line-height:1.2;letter-spacing:-.055em}section:not(.hero){padding:90px 0 0}article{border-top:1px solid var(--line);padding:34px 0;display:grid;grid-template-columns:1fr 2fr;gap:32px}summary{cursor:pointer;font-weight:bold;color:var(--b)}details p{font-size:16px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.tags span{font:13px monospace;background:#e9edfb;color:#213f9d;padding:6px 10px;border-radius:4px}.lab{background:#171e32;color:white;padding:24px;border-radius:12px;margin-top:22px}.lab p{color:#dae3ff;margin:0 0 14px;font-size:15px}pre{font:14px/1.7 monospace;white-space:pre-wrap;color:#b4ccff}.lab button{padding:12px}.contact{background:var(--b);color:white;padding:50px;border-radius:14px;margin:75px 0 20px}.contact a{font-size:clamp(16px,3vw,32px);border-bottom:1px solid}.contact h2{margin:0 0 20px}footer{padding:24px 0 40px;font-size:15px}svg{vertical-align:middle}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:54px 0 25px}.art{max-width:520px;margin:auto}.stats{grid-template-columns:1fr 1fr;gap:25px}.stats div{padding:0;border:0}.stats b{font-size:34px}article{grid-template-columns:1fr;gap:12px}header{height:74px;gap:12px}nav{gap:15px}nav a:last-child{display:none}.contact{padding:26px 16px}section:not(.hero){padding-top:60px}footer{gap:12px;flex-wrap:wrap}.btn{padding:14px 15px}header .btn{padding:10px;font-size:13px}.hero h3{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{color-scheme:dark}
+body{background:radial-gradient(ellipse 58% 640px at 75% 360px,#101f42,transparent),#080d17;color:#eff4ff;--b:#86adff;--line:#263145}
+header,footer{color:#dae4f7}
+.mark{color:white}
+.status{color:#adbedb}.status:before{background:#48e4ac;box-shadow:0 0 0 4px #193932;animation:pulse 3s ease-in-out infinite}
+p,.stats div{color:#abb9d0}.stats b{color:#f1f6ff}
+.btn,button,header .btn{background:#3566ef;border-color:#527ffd;transition:transform .22s,background .22s,box-shadow .22s}
+.outline,header .btn{background:#111c30;border-color:#344667}
+.btn:hover,button:hover{transform:translateY(-3px);background:#2857d6;box-shadow:0 9px 26px #245af637}
+button:disabled{opacity:.65;cursor:wait}
+.tags span{background:#142442;color:#acc9ff}
+.lab{background:#101a2d;border:1px solid var(--line)}
+.art{overflow:visible;filter:drop-shadow(0 18px 32px #1146df29)}
+.layer{animation:float 6s ease-in-out infinite;transition:translate .5s}
+.layer:nth-of-type(2){animation-delay:-1s}.layer:nth-of-type(3){animation-delay:-2s}
+@media(hover:hover){.art:hover .layer:first-of-type{translate:0 18px}.art:hover .layer:nth-of-type(3){translate:0 -18px}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #35dc9f14}}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.hero>div>*,.art,details[open] p{animation:enter .7s backwards}
+.hero h1{animation-delay:.09s}.hero h3{animation-delay:.17s}.hero p{animation-delay:.24s}.hero .actions{animation-delay:.32s}
+.revealed{animation:enter .65s backwards}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:linear-gradient(125deg,#152b58,#10192b 70%);border:1px solid #304773}
+.contact a{font-size:clamp(16px,2vw,23px);color:#b6d1ff}
+.contact h2{font-size:clamp(36px,4.5vw,60px);margin-top:16px}
+form{display:grid;gap:16px}label{font-size:15px;font-weight:bold}
+input,textarea{display:block;margin-top:6px;background:#080f1e;border:1px solid #374866;border-radius:7px;width:100%;font:16px/1.5 Arial;padding:12px;color:#fff;resize:vertical}
+:focus-visible{outline:3px solid #88c1ff;outline-offset:3px}
+form p{font-size:13px;margin:0;color:#bfcae0}#result{font-size:15px;color:#fff}
+@media(max-width:850px){.contact{grid-template-columns:1fr;gap:26px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;translate:none!important;transform:none!important}}
+body{background:#060609;color:#f6f5fa;--b:#c4adff;--line:#27262f;overflow-x:hidden}
+header{position:relative;z-index:3;border:0;height:86px}
+.logo{display:flex;color:#fff}
+header nav{font-size:14px;color:#c5c3ce;gap:36px}
+.intro{height:clamp(690px,calc(96svh - 86px),910px);position:relative;text-align:center;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,#18112755,transparent 65%)}
+.light{position:absolute;bottom:0;width:100%;height:66%;z-index:-1;background:radial-gradient(ellipse at 50% 71%,#966bff80,transparent 31%),linear-gradient(172deg,transparent 58%,#473aa944 64%,transparent 66%);mix-blend-mode:screen}
+#beams{width:100%;height:100%;display:block;opacity:0;background:#000;transition:opacity .6s}
+.copy{position:relative;top:clamp(56px,8vh,106px);padding:0 14px}
+.copy>*{animation:enter .8s backwards}
+.status{justify-content:center;color:#c2bfce;font:13px Arial;letter-spacing:.3px;text-transform:none}
+.status i{height:3px;width:3px;border-radius:100%;background:#777381}
+.status:before{width:7px;height:7px}
+h1{font-size:clamp(92px,10vw,158px);letter-spacing:-.083em;line-height:1.06;font-weight:500;margin:19px 0 20px;animation-delay:.08s!important}
+em{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.075em;background:linear-gradient(118deg,#f3efff 8%,#c6a8ff 52%,#ffd6cb);background-clip:text;color:transparent;padding-right:.08em}
+.copy h3{font-size:clamp(19px,1.65vw,26px);font-weight:400;letter-spacing:-.03em;animation-delay:.15s}
+.copy h3 span{color:#ae94ff;margin:0 4px}
+.copy p{margin:17px auto 26px;animation-delay:.23s}
+.copy .actions{justify-content:center;animation-delay:.32s}
+p,.lab p{color:#a7a5b4}
+.btn,button,header .btn{background:#f3efff;color:#15121b;border:1px solid #ffffff48;border-radius:100px;font-size:14px;padding:15px 23px}
+.btn.outline{color:#eeeaf8;background:#14131bba;border-color:#ffffff32}
+header .btn{padding:11px 18px}
+.btn:hover,button:hover{background:#dacaff;color:#171120;box-shadow:0 0 28px #bc8fff33}
+.core{width:60px;position:absolute;top:80.86%;left:50%;translate:-50% -50%;filter:drop-shadow(0 0 14px #ad83ff);transition:scale .3s}
+.core:hover{scale:1.15}
+.intro:after,#journey:before{content:'';position:absolute;width:2px;left:calc(50% - 1px);top:calc(80.86% + 30px);bottom:0;background:linear-gradient(white,#9462ff);box-shadow:0 0 12px #a57dff}
+#journey{position:relative;padding-top:76px}
+#journey:before{top:0;bottom:auto;height:50px;background:linear-gradient(#9462ff,transparent)}
+.title{text-align:center}
+h2,h3{font-weight:500}h2{font-size:clamp(46px,5.3vw,78px)}
+small{font-size:12px;font-weight:400;letter-spacing:1.7px}
+.trail{position:relative;max-width:1050px;margin:auto;padding-top:15px}
+.rail{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#24212e}
+.rail div{height:0;background:linear-gradient(#443370,#ab8bff 90%,white);box-shadow:0 0 13px #9565ff;position:relative}
+.rail div:after,.step:before{content:'';position:absolute;left:50%;translate:-50% -50%;top:100%;width:10px;height:10px;border-radius:50%;background:white;box-shadow:0 0 18px 5px #9565ff}
+.step{display:grid;grid-template-columns:1fr 1fr;gap:16%;align-items:center;position:relative;padding:62px 0}
+.step:before{top:50%;background:#130e20;border:2px solid #8970c9;box-shadow:0 0 0 7px #151020}
+.step.on:before{background:white;box-shadow:0 0 15px 4px #9361ff}
+.step:nth-child(odd)>:first-child{order:2}
+.step h3{margin-top:12px;font-size:clamp(29px,3vw,42px);line-height:1.12}
+.panel,.lab,.contact{background:radial-gradient(ellipse at 10% 0,#241a39,transparent 83%),#100f17;border:1px solid #363142;border-radius:22px}
+.panel{padding:32px;overflow:hidden}
+.panel strong{display:block;font-size:clamp(36px,4vw,60px);letter-spacing:-.06em;font-weight:400}
+.scale{background:#2b2637;border-radius:6px;margin:18px 0 25px}
+.scale i{display:block;height:7px;background:linear-gradient(90deg,#6542e5,#e6cdff);box-shadow:0 0 20px #9155fa85;width:33%;transition:width .55s;border-radius:6px}
+.switch{display:flex;gap:8px}
+.switch button{padding:8px 18px;font-size:13px}
+.switch [aria-pressed=false]{background:transparent;color:#b5aec9}
+.tags span,.deploy span{background:#1b1626;color:#cfbbfc}
+.matrix{display:grid;grid-template-columns:repeat(20,1fr);gap:6px;margin:20px 0}
+.matrix i{height:8px;border-radius:2px;background:#b297ff;opacity:.22;animation:twinkle 4s infinite}
+@keyframes twinkle{50%{opacity:1;box-shadow:0 0 7px #976eff}}
+.network svg{display:block;width:100%}
+.flow{stroke-dasharray:25 230;animation:trace 3s infinite linear}
+@keyframes trace{to{stroke-dashoffset:-255}}
+.deploy{display:flex;align-items:center;margin:25px 0}
+.deploy span{padding:9px;border:1px solid #564378;border-radius:8px;font:13px monospace}
+.deploy i{flex:1;height:2px;background:linear-gradient(90deg,#403450,#d8bcff,#403450);background-size:200% 100%;animation:dash 2s linear infinite}
+@keyframes dash{to{background-position:-200% 0}}
+.more,summary,.contact a{color:#c7abff}
+input,textarea,select{background:#0a0910;border-color:#393344}
+#work,#experience{padding-top:120px}
+article{padding:48px 0}
+article h3{font-size:clamp(24px,2.3vw,34px)}
+.contact{margin-top:70px}
+@media(max-width:850px){
+header nav{gap:16px}header .btn{font-size:13px;padding:10px 14px}
+.step{gap:10%}.panel{padding:20px}
+.copy{top:80px}.intro{height:700px}.copy h1{font-size:11vw}
+}
+@media(max-width:680px){
+header{height:72px}nav a:nth-child(3){display:none}
+header nav{font-size:13px;gap:12px}.logo svg{width:32px}
+.intro{height:clamp(610px,83svh,760px)}.copy{top:55px}.copy h1{font-size:13.8vw;line-height:1.2;margin:22px auto}
+.copy p{font-size:16px;max-width:355px}.wide{display:none}
+.copy h3{font-size:17px;line-height:1.5;max-width:290px;margin:auto}.copy h3 span{display:block;height:0;color:transparent}
+.actions{gap:9px}.copy .btn{padding:14px 15px;font-size:13px;gap:8px}
+.step{display:flex;flex-direction:column;gap:22px;align-items:stretch;padding:36px 0 36px 32px}
+.rail,.step:before{left:5px}.step:before{top:51px}.step:nth-child(odd)>:first-child{order:0}
+.panel{padding:22px 18px}.matrix{gap:4px}.deploy span{font-size:11px;padding:6px}
+.title h2{font-size:40px}.core{width:48px}.light{height:50%}.core{top:85.5%}.intro:after{top:calc(85.5% + 24px)}
+}
+@media(max-width:370px){header nav a:first-child{display:none}.copy .btn{padding:12px}}
+@media(prefers-reduced-motion:reduce){.core:hover{scale:1}}
+.light{mask-image:linear-gradient(transparent,#000 20%,#000 86%,transparent)}
+#beams{mix-blend-mode:screen}
+#motion{position:absolute;bottom:18px;right:5%;color:#cec6df;background:#100e17b3;border-color:#ffffff30;padding:0;height:38px;width:38px;display:grid;place-items:center}
+#motion svg{width:16px;fill:currentColor}
+.paused *,.paused *::before{animation-play-state:paused!important}
+.paused .revealed,.paused .copy>*{animation:none!important}
+@media(prefers-reduced-motion:reduce){#motion{display:none}}
+@media(max-width:680px){.light{height:57%}.core{top:83.47%}.intro:after{top:calc(83.47% + 24px)}.copy p{max-width:315px}}
+</style>
+<body><header id="top"><a class="logo" href="#top" aria-label="Manas Mishra"><svg width="42" height="32" viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M2 28L14 4l8 16 8-16 12 24M14 28l8-16 8 16"/></svg></a><nav><a href="#journey">Journey</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="https://github.com/Manas2202">GitHub ↗</a></nav><a class="btn outline" href="#contact">Get in touch ↗</a></header>
+<div class="intro">
+<div class="light"><canvas id="beams" aria-hidden="true"></canvas></div>
+<div class="copy"><div class="status mono">Open to work <i></i> Pune, India</div>
+<h1>Manas <em>Mishra</em></h1>
+<h3>Backend Engineer <span>·</span> SDE 2 at Bajaj Finserv Health</h3>
+<p>I build systems that handle real traffic, recover from failures<br class="wide"> and help engineers ship with confidence.</p>
+<div class="actions"><a class="btn" href="#journey">Explore my journey ↓</a><a class="btn outline" href="Manas_Mishra_Resume.pdf" download>Résumé <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a></div></div>
+<a href="#journey" class="core" aria-label="Scroll to journey"><svg viewBox="0 0 68 78" fill="none" stroke="#fff" stroke-width="1.2"><defs><linearGradient id="gem" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset=".46" stop-color="#9981fe"/><stop offset="1" stop-color="#261267"/></linearGradient></defs><path fill="url(#gem)" d="M34 2L64 39 34 76 4 39Z"/><path fill="#fff" fill-opacity=".45" d="M34 2L44 39 34 76 24 39Z"/><path d="M4 39H64M34 2V76"/></svg></a>
+<button id="motion" aria-label="Pause animation" title="Pause animation"><svg viewBox="0 0 16 16"><path d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg></button>
+</div>
+<main>
+<section id="journey"><div class="title"><small>01 / Engineering journey</small><h2>Problems I’ve <em>solved</em></h2></div>
+<div class="trail"><div class="rail"><div></div></div>
+<div class="step"><div><small>01 · Performance</small><h3>Where did that second go?</h3><p>Pages in a multi-tenant application took about 1.5 seconds to load. I added Redis caching and built a custom rule engine in NestJS. Page loads dropped below half a second.</p><div class="tags"><span>Redis</span><span>NestJS</span><span>TypeScript</span></div></div>
+<div class="panel speed"><small>Page load time</small><strong id="latency">&lt;500 ms</strong><div class="scale"><i></i></div><div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button></div></div></div>
+<div class="step"><div><small>02 · Data protection</small><h3>How do you search encrypted records?</h3><p>I implemented field-level encryption for personal information across 26.5 million user records. Hashed lookup keys let the application keep exact-match searches fast.</p><div class="tags"><span>Data privacy</span><span>Exact search</span></div></div>
+<div class="panel vault"><small>Protected user records</small><strong>26.5 million</strong><div class="matrix" aria-hidden="true"></div></div></div>
+<div class="step"><div><small>03 · Distributed systems</small><h3>Scaling an insurance platform</h3><p>I designed and built seven NestJS microservices for an international insurance sales platform handling over 150,000 requests a day. I also built asynchronous messaging with ActiveMQ Artemis for 50,000–70,000 daily messages.</p><div class="tags"><span>Node.js</span><span>ActiveMQ Artemis</span><span>REST</span></div></div>
+<div class="panel network"><small>Daily requests</small><strong>150K+</strong><svg viewBox="0 0 340 95" role="img" aria-label="API traffic branching into seven services"><g id="paths"></g></svg></div></div>
+<div class="step"><div><small>04 · Developer tooling</small><h3>One release process, many teams</h3><p>I standardised Azure DevOps pipelines to cut duplication by about 60%. Later, I built Samaritan so engineers could manage Docker Swarm deployments across Azure VMs from one place.</p><a class="more" href="#samaritan">See the deployment project ↘</a></div>
+<div class="panel release"><small>Pipeline duplication</small><strong>↓ ~60%</strong><div class="deploy"><span>Build</span><i></i><span>Test</span><i></i><span>Deploy</span></div></div></div>
+</div></section>
+<section id="work"><small>02 / Selected projects</small><h2>Things I’ve built</h2>
+<article><div><small>Personal project</small><h3>Flash / Job Pilot</h3></div><div><h3>How do you tailor a résumé without inventing experience?</h3><p>I built a multi-user job search platform that collects openings, ranks them against a candidate’s profile and generates a one-page résumé for review. Candidates verify their facts before the model can use them.</p><div class="tags"><span>NestJS</span><span>TypeScript</span><span>MongoDB</span><span>BullMQ</span><span>Redis</span><span>Claude</span><span>React</span></div>
+<details><summary>Explore the architecture</summary><p><b>Collect once, score individually.</b> Scheduled workers collect and deduplicate listings. Rules screen jobs for skills, location and experience before the more expensive model pass. When the shared daily budget runs out, remaining jobs carry over.</p><p><b>Keep the original as a fallback.</b> Code compares each rewritten bullet with its source. If “built APIs” becomes “led a team building APIs”, the new leadership claim triggers a rejection. The same checks cover changed quantities, unsupported tools and new proper nouns.</p><p><b>Leave the decision to the candidate.</b> Puppeteer renders the PDF. Users review matches, apply and track outcomes in React. Docker Compose runs the services behind Caddy.</p></details></div></article>
+<article id="samaritan"><div><small>Production work · Bajaj Finserv Health</small><h3>Samaritan</h3></div><div><h3>Deployment controls for Docker Swarm</h3><p>I built a control plane and Go agent to deploy, scale, monitor and roll back services across Azure VMs. Teams sign in through Azure AD. The agent receives signed tasks, and Argo CD manages the control plane on AKS.</p><div class="tags"><span>Go</span><span>NestJS</span><span>Docker Swarm</span><span>AKS</span><span>Argo CD</span></div></div></article>
+<article><div><small>Interactive demo</small><h3>Queue Lab</h3></div><div><h3>What happens when a worker fails?</h3><p>Run a simulated delivery with a three-attempt limit. A failed job waits one second, then two seconds. A third failure moves it to a dead-letter queue for manual replay.</p><div class="lab"><p>Worker failures before recovery</p><div class="actions"><select aria-label="Failures before recovery" id="fails" style="padding:12px;font-size:15px;border-radius:6px"><option value="0">None</option><option selected value="2">Two failures</option><option value="3">Three failures</option></select><button id="run">Run job →</button><button id="replay" hidden style="display:none">Replay</button></div><pre id="log" aria-live="polite">Ready · No jobs queued</pre></div></div></article></section>
+<section id="experience"><small>03 / Experience</small><h2>Bajaj Finserv Health</h2>
+<article><small>Jun 2026 — Present</small><div><h3>Software Development Engineer 2</h3><p>I designed seven NestJS microservices serving 150K+ requests a day for an international insurance sales platform. I also led three developers on a pharmacy platform and built asynchronous messaging with ActiveMQ Artemis.</p></div></article>
+<article><small>Nov 2024 — May 2026</small><div><h3>Software Development Engineer 1</h3><p>Redis caching and a custom rule engine brought page loads down from roughly 1.5 seconds to under 500 ms. I implemented field-level encryption for 26.5 million records and reduced pipeline duplication by about 60%.</p></div></article>
+<article><small>Jul 2023 — Oct 2024</small><div><h3>Associate</h3><p>I developed 20+ REST APIs with authentication and monitoring, and cut build and deployment time by up to 40%.</p></div></article>
+<article><small>2019 — 2023</small><div><h3>UIT RGPV, Bhopal</h3> B.Tech in Computer Science and Engineering · 8.51/10 CGPA</div></article></section>
+<div class="contact" id="contact"><div><small>04 / Contact</small><h2>Let’s talk.</h2><p>Hiring for a backend role or curious about a project? Leave a message here or email me directly.</p><a href="mailto:manasmee2202@gmail.com">manasmee2202@gmail.com ↗</a></div>
+<form id="inquiry" action="https://formsubmit.co/manasmee2202@gmail.com" method="post">
+<label>Your name<input autocomplete="name" name="name" required maxlength="100" pattern=".*\S.*"></label>
+<label>Email address<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+<label>Company (optional)<input name="company" autocomplete="organization" maxlength="140"></label>
+<label>Message<textarea name="message" rows="4" required maxlength="4000" placeholder="Tell me about the role, team or project…"></textarea></label>
+<input type="hidden" name="_subject" value="New portfolio inquiry for Manas">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button type="submit">Send message ↗</button>
+<p>FormSubmit processes your details to email me your message.</p>
+<div role="status" id="result"></div></form></div></main>
+<footer><a href="https://github.com/Manas2202">GitHub ↗</a><a href="Manas_Mishra_Resume.pdf">View résumé ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const byId=id=>document.getElementById(id),run=byId('run'),replay=byId('replay'),log=byId('log'),fails=byId('fails')
+let id=0
+async function deliver(n,retry=false){
+run.disabled=fails.disabled=true
+replay.style.display='none'
+log.textContent=retry?'Replaying job '+id+' after recovery':'Job '+(++id)+' queued'
+for(let i=1;i<=3;i++){
+await new Promise(r=>setTimeout(r,200))
+log.textContent+='\nAttempt '+i+' · '
+if(i>n){log.textContent+='Delivered';break}
+if(i===3){log.textContent+='Failed → Dead-letter queue';replay.hidden=false;replay.style.display='inline-flex';break}
+log.textContent+='Failed → retry in '+i+'s'
+await new Promise(r=>setTimeout(r,i*1000))
+}
+run.disabled=fails.disabled=false
+}
+run.onclick=()=>deliver(+fails.value)
+replay.onclick=()=>deliver(0,true)
+
+const rail=document.querySelector('.rail'),stages=[...document.querySelectorAll('.step')]
+function progress(){
+ const r=rail.getBoundingClientRect(),y=innerHeight*.62
+ rail.firstElementChild.style.height=Math.max(0,Math.min(r.height,y-r.top))+'px'
+ for(const stage of stages){
+ const bounds=stage.getBoundingClientRect()
+ stage.classList.toggle('on',bounds.top+(innerWidth<=680?51:bounds.height/2)<y)
+ }
+}
+addEventListener('scroll',progress,{passive:true})
+new ResizeObserver(progress).observe(document.body)
+progress()
+const toggles=document.querySelectorAll('.switch button')
+toggles.forEach((btn,i)=>btn.onclick=()=>{
+ toggles.forEach(el=>el.setAttribute('aria-pressed',el===btn))
+ byId('latency').textContent=i?'<500 ms':'~1,500 ms'
+ document.querySelector('.scale i').style.width=i?'33%':'100%'
+})
+document.querySelector('.matrix').innerHTML=Array.from({length:120},(_,i)=>'<i style="animation-delay:-'+(i*17%41)/10+'s"></i>').join('')
+byId('paths').innerHTML=Array.from({length:7},(_,i)=>{
+ const x=i*50+20,path='M170 6 C170 55 '+x+' 30 '+x+' 79'
+ return '<path fill="none" stroke="#514064" d="'+path+'"/><path class="flow" fill="none" stroke="#d8bfff" stroke-width="2" d="'+path+'" style="animation-delay:-'+i*.37+'s"/><circle cx="'+x+'" cy="80" r="5" fill="#c9aaff"/>'
+}).join('')+'<circle cx="170" cy="6" r="5" fill="white"/>'
+
+const observer=new IntersectionObserver(entries=>{
+ for(const entry of entries)if(entry.isIntersecting){
+ entry.target.classList.add('revealed')
+ observer.unobserve(entry.target)
+ }
+},{threshold:.08})
+document.querySelectorAll('article,.contact,.panel').forEach(el=>observer.observe(el))
+const form=byId('inquiry'),result=byId('result'),send=form.querySelector('button')
+form.onsubmit=async e=>{
+ e.preventDefault()
+ if(send.disabled)return
+ const data=Object.fromEntries(new FormData(form))
+ if(!data.message.trim()){result.textContent='Please enter your message.';return}
+ send.disabled=true
+ result.textContent='Sending…'
+ try{
+ const response=await fetch(form.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{
+ method:'POST',headers:{Accept:'application/json','Content-Type':'application/json'},
+ body:JSON.stringify(data),signal:AbortSignal.timeout(15000)})
+ const answer=await response.json()
+ if(!response.ok||String(answer.success)!=='true'||/activat/i.test(answer.message||''))throw Error()
+ form.reset()
+ result.textContent='Thank you! Your message was submitted.'
+ }catch{
+ result.textContent='Delivery could not be confirmed. Your text is still here. Please use the direct email link.'
+ }finally{send.disabled=false}
+}
+</script><script src="scene.bundle.js"></script></html>
