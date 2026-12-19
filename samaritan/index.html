@@ -2,15 +2,34 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}body{margin:0;background:#070d11;color:#eff8f6;font:17px/1.58 system-ui,sans-serif;--a:#72f1c8;--l:#253338}main,header,footer{width:min(1240px,90%);margin:auto}header,footer,nav,.row,.controls{display:flex;align-items:center;gap:18px}header,footer,.row{justify-content:space-between}header{height:84px;border-bottom:1px solid var(--l)}a,button{color:inherit;text-decoration:none;font:500 14px system-ui;cursor:pointer}nav{gap:28px}.brand{font-size:18px;letter-spacing:-.7px;font-weight:650;display:flex;align-items:center;gap:10px}.brand svg{width:32px}button,.pill{background:#101a20;border:1px solid #324347;padding:13px 19px;border-radius:40px;transition:.2s}button:hover,.pill:hover{background:#193534;border-color:var(--a)}a:hover{color:var(--a)}.primary{background:var(--a);color:#04211b;border-color:transparent;font-weight:650}.primary:hover{background:#afffe7}small,.mono{font:12px/1.6 ui-monospace,monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--a)}h1,h2,h3,p{margin:0}h1,h2{font-size:clamp(52px,6vw,99px);line-height:1.01;font-weight:520;letter-spacing:-.076em;margin:24px 0}h1{font-size:clamp(48px,5.1vw,80px)}h1 em,h2 em{font:italic 1.08em Georgia,serif;color:var(--a);letter-spacing:-.07em}p{color:#a9bbbf;max-width:50ch}#tour{display:grid;grid-template-columns:40% 60%;align-items:center;min-height:clamp(560px,72vh,820px)}.copy{z-index:1}.copy p{max-width:41ch;min-height:108px}.controls{margin-top:30px;gap:10px;flex-wrap:wrap}.visual{position:relative;aspect-ratio:1.15;width:100%;background:radial-gradient(ellipse,#17464180,transparent 68%)}canvas{width:100%;height:100%;display:block;touch-action:pan-y}.label{position:absolute;border:1px solid #375555;background:#091719e6;padding:5px 11px;font:11px monospace;border-radius:6px;box-shadow:0 4px 14px #04090788;white-space:nowrap;translate:-50% -50%;pointer-events:none}.label.hot{color:var(--a);border-color:var(--a)}.legend{position:absolute;bottom:0;right:0;color:#879a9f;font-size:10px}#tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:24px 0 100px}#tabs button{border-radius:0;text-align:left;padding:18px 0;border:0;border-top:2px solid var(--l);background:none;color:#9aabae}#tabs button[aria-pressed=true],#tabs button:hover{border-color:var(--a);color:var(--a)}#tabs b{display:inline-block;margin-right:10px;font:12px monospace}.show{animation:in .5s both}@keyframes in{from{transform:translateY(12px);opacity:0}}#lab{padding:55px;border:1px solid #28403f;border-radius:24px;background:linear-gradient(120deg,#0e2324,#0b131b);display:grid;grid-template-columns:1fr 1fr;gap:52px}h2{font-size:clamp(38px,4vw,62px)}select{display:block;background:#071316;color:white;font:15px system-ui;padding:13px;border:1px solid #39514e;border-radius:9px;margin:6px 0 18px;width:100%}label{font-size:14px}#output{padding:24px;background:#050d10;border-radius:14px;font:14px/1.8 monospace;min-height:250px;white-space:pre-line;color:#adffdc;margin-top:16px}#details{margin:120px 0 74px}details{border-top:1px solid var(--l);padding:24px 0}summary{font-size:clamp(20px,2vw,32px);cursor:pointer;letter-spacing:-.04em;list-style:none}summary:after{content:'+';float:right;color:var(--a)}details[open] summary:after{content:'−'}details p{max-width:78ch;margin:18px 0}footer{border-top:1px solid var(--l);padding:30px 0;color:#b1baba}#fallback{padding:20%;font-size:22px}.dim{font-size:13px;margin-top:16px}
 @media(max-width:850px){#tour,#lab{grid-template-columns:1fr}#tour{padding-top:50px}.copy p{min-height:0}.visual{max-width:600px;margin:auto}#tabs{grid-template-columns:repeat(3,1fr);margin-bottom:64px;gap:6px}#tabs button{font-size:12px}#tabs b{margin-right:4px}nav>a:not(.pill){display:none}#lab{padding:23px;gap:24px}.label{font-size:9px;padding:3px 6px}header{height:68px}.pill{font-size:12px;padding:10px}h1{font-size:clamp(44px,10vw,68px)}.legend{font-size:9px}.controls{margin:20px 0 8px}#details{margin:75px 0}footer{flex-wrap:wrap}button{padding:12px 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-</style>
-<header><a class="brand" href="#tour"><svg viewBox="0 0 32 34" fill="none" stroke="#72f1c8" stroke-width="2.3"><path d="M2 9L16 2L30 9L16 16Z M2 16L16 23L30 16 M2 23L16 30L30 23"/></svg>Samaritan</a><nav><a href="#lab">Deployment lab</a><a href="#details">Architecture</a><a class="pill" href="../">Manas Mishra ↗</a></nav></header>
-<main><section id="tour"><div class="copy"><div id="story" aria-live="polite"></div><div class="controls"><button id="prev" aria-label="Previous chapter">←</button><button class="primary" id="next">Start walkthrough →</button><button id="motion">Pause</button></div></div>
+</style><link rel="stylesheet" href="journey.css">
+<header><a class="brand" href="#tour"><svg viewBox="0 0 32 34" fill="none" stroke="#72f1c8" stroke-width="2.3"><path d="M2 9L16 2L30 9L16 16Z M2 16L16 23L30 16 M2 23L16 30L30 23"/></svg>Samaritan</a><nav><a href="#explore">System map</a><a href="#lab">Deployment lab</a><a href="#details">Architecture</a><a class="pill" href="../">Manas Mishra ↗</a></nav></header>
+<main><section id="tour"><div class="copy"><div id="story" aria-live="polite"></div><div class="controls"><button id="prev" aria-label="Previous chapter">←</button><button class="primary" id="next">Start walkthrough →</button><button id="motion">Pause</button><a href="#explore" style="display:block;width:100%;color:#94efda;margin-top:8px">Explore projects and admin ↓</a></div></div>
 <div class="visual"><canvas aria-label="Three-dimensional diagram of the control plane and two illustrative clusters"></canvas><div id="fallback" hidden>Developer → Control plane → Cluster agent → Swarm services</div><div class="mono legend">Concept simulation · Sample data</div></div></section>
 <div id="tabs" aria-label="Chapters"></div>
-<section id="lab"><div><small>Interactive deployment lab</small><h2>Did the release <em>land?</em></h2><p>Try a deployment to a fictional catalog service. Change the operator’s permissions or interrupt the agent’s reply to see why a missing response matters.</p><div id="output" role="status" aria-live="polite">Ready · catalog-api
+<section id="explore">
+<div class="portal"><small>Interactive system map</small><h2>Choose your <em>path.</em></h2><p>Follow a beam into a workspace. Pick a task to see which parts of Samaritan respond.</p></div>
+<div id="tree">
+<svg id="wires" aria-hidden="true"></svg>
+<div id="source" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 3 56 17V46L32 61 8 46V17Z M8 17 32 31 56 17 M32 31V61" stroke="currentColor" stroke-width="2" fill="#0c292c"/><path d="M32 3 56 17 32 31 8 17Z" fill="#a2ffeb"/></svg></div>
+<div id="fork">
+<button class="role" id="projects"><b>Project workspace</b><span>Operate your services</span></button>
+<button class="role" id="admins"><b>Admin console</b><span>Manage the platform</span></button>
+</div>
+<div id="leaves"></div>
+</div>
+<div id="station" aria-live="polite">
+<div id="brief"></div>
+<div id="model"><canvas id="mini" aria-label="Animated model of the selected operation"></canvas><div id="gauge"></div><div id="measure"></div></div>
+<div id="route"></div>
+<div class="railnav"><a href="#explore">↑ All branches</a><span id="count"></span><button id="step">Next branch →</button></div>
+</div>
+<div class="bridge"></div>
+</section>
+<section id="lab"><div><small>Interactive deployment lab</small><h2>Did the release <em>land?</em></h2><p>Try a deployment to a fictional catalog service. Change the operator’s permissions or interrupt the agent’s reply to see why a missing response matters.</p><div id="track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div id="output" role="status" aria-live="polite">Ready · catalog-api
 Current image   v1
 Requested image v2</div></div><div><label>Operator access<select id="access"><option>Release manager</option><option>Support · restart only</option></select></label><label>Simulated outcome<select id="outcome"><option>Healthy rollout</option><option>Health check fails</option><option>Agent response lost</option></select></label><button class="primary" id="deploy">Deploy v2 →</button> <button id="recover" hidden></button><p class="dim">Runs entirely in your browser. No infrastructure connection.</p></div></section>
-<section id="details"><small>Behind the design</small><h2>How it <em>works</em></h2>
+<div class="bridge"></div><section id="details"><small>Behind the design</small><h2>How it <em>works</em></h2>
 <details open><summary>01　One project across several machines</summary><p>I built Samaritan to let developers operate their own services on shared Docker Swarm infrastructure without handing out server access. A project groups services, stacks, machines, databases, environment files and health checks. Resources can span clusters. Overlapping machine reports are consolidated into one inventory.</p></details>
 <details><summary>02　Identity and access</summary><p>Azure AD identifies the person. Samaritan checks project permissions for each action. Support can inspect logs or restart services without being able to deploy an image. Scaling, releases, environment editing and alert management have separate permissions.</p><p>Administrators manage projects, access, machine inventory and agent releases. Application teams manage their service versions separately. Audit history records who requested a change.</p></details>
 <details><summary>03　From browser to Swarm</summary><p>The Next.js workspace sends requests through Azure API Management to a NestJS control plane on AKS. MongoDB stores tasks and audit events. The outbound agent design shown here lets a Go agent report cluster state, retrieve signed work and send progress back to the operator.</p><p>A signed project manifest defines scope. The agent applies authorised operations locally. This illustration explains the intended communication flow using fictional resources.</p></details>
@@ -18,7 +37,7 @@ Requested image v2</div></div><div><label>Operator access<select id="access"><op
 <details><summary>05　Service rollback and configuration</summary><p>Operators can inspect, restart, scale, stop or roll back services and deploy stacks. A service rollback restores its earlier specification. Environment files have a separate version history and restore action. Values stay masked until an authorised user requests them and are excluded from audit logs.</p></details>
 <details><summary>06　Monitoring and alerts</summary><p>Machine and container metrics sit alongside service state, database visibility, HTTP checks and certificate expiry. The control plane can detect when an agent stops reporting. A condition describes the problem, a rule selects recipients and email delivers the alert.</p></details>
 <p class="dim">Independent project walkthrough by Manas Mishra. All graphics and scenarios are illustrative. The internal application and source code remain private.</p></section></main>
-<footer><a href="../">← Back to portfolio</a><a href="#tour">Replay tour ↑</a><a href="../#contact">Get in touch ↗</a></footer>
+<footer><a href="../">← Back to portfolio</a><a href="#tour" onclick="show(0)">Replay tour ↑</a><a href="../#contact">Get in touch ↗</a></footer>
 <script>
 const $=id=>document.getElementById(id)
 const chapters=[
@@ -33,12 +52,12 @@ function show(n){
  chapter=(n+6)%6
  const [title,a,b,p]=chapters[chapter]
  $('story').innerHTML='<div class="show"><small>0'+(chapter+1)+' / 06　·　'+title+'</small><h1>'+a+'<br><em>'+b+'</em></h1><p>'+p+'</p></div>'
- $('next').textContent=chapter===5?'Try deployment ↓':chapter?'Next chapter →':'Start walkthrough →'
+ $('next').textContent=chapter===5?'Choose a path ↓':chapter?'Next chapter →':'Start walkthrough →'
  Array.from($('tabs').children).forEach((e,i)=>e.setAttribute('aria-pressed',i===chapter))
 }
 chapters.forEach(([title],i)=>{let b=document.createElement('button');b.innerHTML='<b>0'+(i+1)+'</b>'+title;b.onclick=()=>{show(i);if(innerWidth<851)$('tour').scrollIntoView()};$('tabs').append(b)})
 $('prev').onclick=()=>show(chapter-1)
-$('next').onclick=()=>chapter===5?$('lab').scrollIntoView():show(chapter+1)
+$('next').onclick=()=>chapter===5?$('explore').scrollIntoView():show(chapter+1)
 $('motion').onclick=()=>{paused=!paused;$('motion').textContent=paused?'Play':'Pause'}
 $('motion').textContent=paused?'Play':'Pause'
 show(0)
@@ -46,13 +65,16 @@ const panel=$('output'),recover=$('recover')
 $('deploy').onclick=async()=>{
  const controls=[$('deploy'),$('access'),$('outcome')],mode=$('outcome').selectedIndex
  recover.hidden=true
+ const dots=Array.from($('track').children)
+ dots.forEach(d=>d.className='')
+ dots[0].className='ok'
  panel.textContent='01  Checking release permission…'
- if($('access').selectedIndex){panel.textContent+='\nDenied · Restart permission cannot deploy an image. No task created.';return}
+ if($('access').selectedIndex){dots[0].className='bad';panel.textContent+='\nDenied · Restart permission cannot deploy an image. No task created.';return}
  controls.forEach(e=>e.disabled=true)
  for(const line of ['02  Pending · Task recorded','03  Sent · Agent collected work','04  Running · Updating catalog-api', ['05  Succeeded · v2 is healthy','05  Failed · v2 health check failed','05  Lost · Final state unknown'][mode]]){
- await new Promise(r=>setTimeout(r,460));panel.textContent+='\n'+line
+ await new Promise(r=>setTimeout(r,460));panel.textContent+='\n'+line;dots[Number(line.slice(0,2))-1].className=mode&&line.startsWith('05')?'bad':'ok'
  }
  controls.forEach(e=>e.disabled=false)
- if(mode){recover.hidden=false;recover.textContent=mode===1?'Roll back':'Check version';recover.onclick=()=>{panel.textContent+=mode===1?'\nRestored v1 · Environment files unchanged.':'\nInspection found healthy v2. No retry needed.';recover.hidden=true}}
+ if(mode){recover.hidden=false;recover.textContent=mode===1?'Roll back':'Check version';recover.onclick=()=>{dots[4].className='ok';panel.textContent+=mode===1?'\nRestored v1 · Environment files unchanged.':'\nInspection found healthy v2. No retry needed.';recover.hidden=true}}
 }
-</script><script src="tour.js"></script></html>
+</script><script src="tour.js"></script><script src="branches.bundle.js"></script></html>
